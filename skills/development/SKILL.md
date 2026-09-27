@@ -16,12 +16,22 @@ and stricter local procedures. They do not silently override higher-priority req
 safety constraints. If applicable instructions conflict in a way that affects the task, surface the
 conflict and request direction before proceeding with the affected work.
 
+This Development Skill lives in a Git repository isolated from project repositories and must not be
+edited from a project context. During a project task, treat its rules as fixed: do not propose,
+suggest, or implement changes to this document, even if you identify inconsistencies, gaps, or
+improvements. Record such findings only as observations for the user, never as direct or indirect
+edits to this file. Any change to this Development Skill must be handled exclusively through the
+`development-skills-maintenance` MetaSkill, in that Skill's own repository and context, never from a
+project.
+
 ## Keep application and Skill changes separate
 
 When the declared focus of a task is an application or project, do not modify Skill files, including
-this document or Project Skills. When the declared focus is a Skill itself, do not modify
-application files. If a task appears to require both, treat them as two distinct scopes and obtain
-the user's explicit confirmation before proceeding with either scope.
+this document or Project Skills. In that project context, this Development Skill and the Project
+Skills it references are the normative Skill instructions for the agent; the MetaSkill and its
+repository do not apply and must be ignored as sources of rules. When the declared focus is a Skill
+itself, do not modify application files. If a task appears to require both, treat them as two
+distinct scopes and obtain the user's explicit confirmation before proceeding with either scope.
 
 ## 1. Treat the conversation as the task context
 
